@@ -1,0 +1,40 @@
+body{
+margin:0;
+font-family:Arial;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(12,1fr);
+gap:10px;
+width:90%;
+margin:auto;
+}
+
+.header{
+grid-column:1 / span 12;
+background:#5a77b0;
+padding:40px;
+text-align:center;
+}
+
+.main{
+grid-column:1 / span 9;
+background:#5a77b0;
+padding:120px;
+text-align:center;
+}
+
+.sidebar{
+grid-column:10 / span 3;
+background:#5a77b0;
+padding:120px;
+text-align:center;
+}
+
+.footer{
+grid-column:1 / span 12;
+background:#5a77b0;
+padding:40px;
+text-align:center;
+}
